@@ -1,0 +1,22 @@
+[
+  {
+    "target": 0.8,
+    "coverage": 0.7704,
+    "average_set_size": 0.7741
+  },
+  {
+    "target": 0.9,
+    "coverage": 0.8907,
+    "average_set_size": 0.9463
+  },
+  {
+    "target": 0.95,
+    "coverage": 0.9574,
+    "average_set_size": 1.1315
+  },
+  {
+    "target": 0.99,
+    "coverage": 0.9963,
+    "average_set_size": 3.1815
+  }
+]
